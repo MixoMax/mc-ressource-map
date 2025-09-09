@@ -1,0 +1,71 @@
+[
+    {
+        "position": {
+            "x": 1526,
+            "z": 416
+        },
+        "inputs": [
+            {
+                "item": "book",
+                "count": 1,
+                "additional_info": null
+            },
+            {
+                "item": "emerald",
+                "count": 34,
+                "additional_info": null
+            }
+        ],
+        "outputs": [
+            {
+                "item": "enchanted_book",
+                "count": 1,
+                "additional_info": "Mending"
+            }
+        ]
+    },
+    {
+        "position": {
+            "x": 1525,
+            "z": 417
+        },
+        "inputs": [
+            {
+                "item": "book",
+                "count": 1,
+                "additional_info": null
+            },
+            {
+                "item": "emerald",
+                "count": 39,
+                "additional_info": null
+            }
+        ],
+        "outputs": [
+            {
+                "item": "enchanted_book",
+                "count": 1,
+                "additional_info": "Feather falling"
+            }
+        ]
+    },
+    {
+        "position": {
+            "x": 1531,
+            "z": 358
+        },
+        "inputs": null,
+        "outputs": [
+            {
+                "item": "wheat",
+                "count": 1,
+                "additional_info": null
+            },
+            {
+                "item": "wheat_seeds",
+                "count": 1,
+                "additional_info": null
+            }
+        ]
+    }
+]
